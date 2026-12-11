@@ -191,50 +191,6 @@ def ativar_desativar_companhia():
 # MENU DA ADMINISTRAÇÃO
 # _________________________________________
 
-def menu_administracao():
-
-    opcao = -1
-
-    while opcao != 0:
-
-        print("\n===== MENU ADMINISTRAÇÃO =====")
-        print("1 - Inserir Companhia")
-        print("2 - Listar Companhias")
-        print("3 - Eliminar Companhia")
-        print("4 - Ativar/Desativar Companhia")
-        print("5 - Inserir Aeroporto")
-        print("6 - Listar Aeroportos")
-        print("7 - Eliminar Aeroportos")
-        print("0 - Voltar")
-
-        opcao = int(input("Escolha uma opção: "))
-
-        if opcao == 1:
-            inserir_companhia()
-
-        elif opcao == 2:
-            listar_companhias()
-
-        elif opcao == 3:
-            eliminar_companhia()
-
-        elif opcao == 4:
-            ativar_desativar_companhia()
-
-        elif opcao == 5:
-            inserir_aeroporto()
-
-        elif opcao == 6:
-            listar_aeroportos()
-        elif opcao == 7:
-            eliminar_aeroportos()
-
-        elif opcao == 0:
-            print("A regressar ao menu principal...")
-
-        else:
-            print("Opção inválida!")
-
 
 # __________________________________________
 # FUNÇÕES DAS COMPANHIAS AÉREAS
@@ -327,42 +283,7 @@ def eliminar_voos():
 
 
 
-def menu_companhias():
 
-    opcao = -1
-
-    while opcao != 0:
-
-        print("\n_____________ COMPANHIAS DE AVIAÇÃO ____________")
-        print("1 - Inserir Voo")
-        print("2 - Consultar Voos")
-        print("3 - Alterar Voo")
-        print("4 - Eliminar Voo")
-        print("5 - Consultar Reservas")
-        print("0 - Voltar")
-
-        opcao = int(input("Escolha uma opção: "))
-
-        if opcao == 1:
-            inserir_voo()
-
-        elif opcao == 2:
-            listar_voos()
-
-        elif opcao == 3:
-            print("Alterar Voo")
-
-        elif opcao == 4:
-             eliminar_voos()
-
-        elif opcao == 5:
-            consultar_reservas()
-            
-        elif opcao == 0:
-            print("A regressar ao menu principal...")
-
-        else:
-            print("Opção inválida!")
 
 
 # _________________________________________
@@ -467,9 +388,9 @@ def menu_passageiros():
             print("Opção inválida!")
 
 
-# ==========================================
+
 # MENU PRINCIPAL
-# ==========================================
+
 
 def menu_principal():
 
